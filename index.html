@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<section>
+    <img src="images/profile.jpeg" alt="My Profile Photo" class="profile-img">
+    <h1>Hello, I am Vivek</h1>
+
+    <h2 id="welcome">Frontend Developer</h2>
+
+    <p>
+        I am learning HTML, CSS and JavaScript.
+        I love creating websites.
+    </p>
+
+<button onclick="changeText()">Change Text</button></section>
+<section class="about">
+    <h1>About Me</h1>
+
+    <p>
+        My name is Vivek.
+        I am a beginner Frontend Developer.
+        I am learning HTML, CSS and JavaScript.
+        My goal is to become a Software Developer.
+    </p>
+</section>
+<section class="skills">
+
+    <h1>My Skills</h1>
+
+    <div class="skill-box">
+        <h3>HTML</h3>
+        <p>Website Structure</p>
+    </div>
+
+    <div class="skill-box">
+        <h3>CSS</h3>
+        <p>Website Designing</p>
+    </div>
+
+    <div class="skill-box">
+        <h3>JavaScript</h3>
+        <p>Website Functionality</p>
+    </div>
+
+</section>
+<section class="projects">
+
+    <h1>My Projects</h1>
+
+    <div class="project-card">
+        <h2>Portfolio Website</h2>
+        <p>My first frontend project using HTML and CSS.</p>
+    </div>
+
+    <div class="project-card">
+        <h2>Student Management</h2>
+        <p>A simple student management website.</p>
+    </div>
+
+</section>
+<section class="contact">
+
+    <h1>Contact Me</h1>
+
+    <form onsubmit="sendMessage(event)">
+
+        <input type="text" placeholder="Enter Your Name" required>
+
+        <input type="email" placeholder="Enter Your Email" required>
+
+        <textarea placeholder="Enter Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+<script src="script.js"></script> 
+<body>
+<nav>
+    <h2>My Portfolio</h2>
+
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Skills</a>
+    <a href="#">Contact</a>
+</nav>
+    <h1>Welcome to My Website</h1>
+
+    <p>Hello! I am learning Frontend Development.</p>
+   <p id="demo">Hello</p>
+<button onclick="changeText()">Click Me</button>
+<button onclick="changeColor()">Change Background</button>
+<button onclick="darkMode()">Dark Mode</button>
+<button onclick="lightMode()">Light Mode</button>
+<h2>My Counter</h2>
+
+<h1 id="count">0</h1>
+
+<button onclick="increase()">+</button>
+<button onclick="decrease()">-</button>
+<button onclick="reset()">Reset</button>
+<h2>Enter Your Name</h2>
+
+<input type="text" id="username" placeholder="Your Name">
+
+<button onclick="showName()">Submit</button>
+
+<h3 id="result"></h3>
+<h2>My Calculator</h2>
+
+<input type="number" id="num1" placeholder="First Number">
+
+<input type="number" id="num2" placeholder="Second Number">
+
+<br><br>
+
+<button onclick="add()">Addition (+)</button>
+
+<h3 id="answer">Answer: </h3>
+<button onclick="subtract()">Subtraction (-)</button>
+
+<button onclick="multiply()">Multiplication (*)</button>
+
+<button onclick="divide()">Division (/)</button>
+<footer>
+    <p>© 2026 Vivek | My Portfolio Website</p>
+    <p>Created with HTML, CSS & JavaScript</p>
+</footer>
+</body>
+</html>
